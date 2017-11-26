@@ -1,0 +1,2 @@
+# Welcome to the pokemon-cmd wiki!
+This project is still in an early beginning, so nothing is set in stone yet. We are aiming to first add a lot of the missing features. Eventually we'll start polishing things and make a worthy pokemon experience. This game should have a full playable version, while also letting anyone customize pokemon, types, moves, items and similar things themselves. The game has no gui, hence the name. We could maybe make pokemon-gui in a few years, if this goes well.
